@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper; until it is published, cite this repository."
+title: "Code of: What 12-lead ECG classifiers keep and lose across databases"
+type: software
+authors:
+  - family-names: Ari
+    given-names: Davut
+    orcid: "https://orcid.org/0000-0001-6439-7957"
+    affiliation: "Department of Computer Engineering, Faculty of Engineering and Architecture, Bitlis Eren University"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/davutari/ecg-classifier-transfer-audit"
+keywords:
+  - electrocardiography
+  - domain shift
+  - calibration
+  - conformal prediction
+  - PTB-XL

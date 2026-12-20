@@ -1,0 +1,13 @@
+# data: downloaded and written by the scripts, never committed, except the released list of duplicate records
+data/raw/
+data/processed/*
+!data/processed/excluded.csv
+# model weights, logits and embeddings written by the runs (the released logits are in results/predictions)
+results/experiments/*/seed*/
+results/experiments/anomaly/
+results/logs/
+# tables and figures of the manuscript
+manuscript/
+__pycache__/
+*.pyc
+.made_by_make_release
