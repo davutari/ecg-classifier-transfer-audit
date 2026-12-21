@@ -1,6 +1,6 @@
 # What 12-lead ECG classifiers keep and lose across databases
 
-Code for the paper of the same title by Davut Ari, Bitlis Eren University, prepared for Physiological Measurement.
+Code for the paper of the same title by Davut Ari, Bitlis Eren University.
 
 Three classifiers of different kinds, a one-dimensional ResNet on the signals, LightGBM and a Kolmogorov-Arnold
 network on 174 handcrafted features, and their fusion by a per-class logistic meta-model are trained once on PTB-XL at
