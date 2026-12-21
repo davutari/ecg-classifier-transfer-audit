@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper; until it is published, cite this repository."
-title: "Code of: What 12-lead ECG classifiers keep and lose across databases"
+title: "Code of: External Validation of 12-Lead ECG Classifiers Across Six Databases: Calibration Loss and Recovery with Local Labels"
 type: software
 authors:
   - family-names: Ari

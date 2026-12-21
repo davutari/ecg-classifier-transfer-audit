@@ -1,4 +1,4 @@
-# What 12-lead ECG classifiers keep and lose across databases
+# External Validation of 12-Lead ECG Classifiers Across Six Databases: Calibration Loss and Recovery with Local Labels
 
 Code for the paper of the same title by Davut Ari, Bitlis Eren University.
 
